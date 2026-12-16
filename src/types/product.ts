@@ -1,12 +1,16 @@
-export type Category='Component' | 'Accessory' | 'Storage';
+export interface CategoryItem {
+    id: number;
+    name: string;
+    description?: string;
+}
 
 export interface Product{
     id:number;
     name:string;
-    category:Category;
     price:number;
     stock:number;
     isActive:boolean;
+    categoryId:number;
+    category?:CategoryItem;
     description?:string;
-    href?:string;
 }
